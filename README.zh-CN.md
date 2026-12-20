@@ -1,13 +1,15 @@
 # 学习通课程资料批量下载器
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/chaoxing-course-material-downloader)](https://github.com/songoao25/chaoxing-course-material-downloader/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/chaoxing-course-material-downloader)](https://github.com/songoao25/chaoxing-course-material-downloader/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/chaoxing-course-material-downloader)](https://github.com/songoao25/chaoxing-course-material-downloader/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/chaoxing-course-material-downloader)](https://github.com/songoao25/chaoxing-course-material-downloader/issues)
 
-[English](README.md) · **简体中文**
+[English](README.md) | **简体中文**
 
 [![CI](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/test.yml/badge.svg)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/test.yml)
 [![Release](https://img.shields.io/github/v/release/SONGOAO25/chaoxing-course-material-downloader?include_prereleases)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/releases)
-[![Last commit](https://img.shields.io/github/last-commit/SONGOAO25/chaoxing-course-material-downloader)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/commits/main)
-[![许可证](https://img.shields.io/github/license/SONGOAO25/chaoxing-course-material-downloader)](LICENSE)
 
 一个本地优先的浏览器扩展：用户在学习通登录并打开课程后，程序扫描“资料”栏目和“章节”中的可下载附件，用户选择目录或文件后逐个下载，并保留课程目录结构。
 

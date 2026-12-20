@@ -1,14 +1,18 @@
 # Chaoxing Course Material Downloader
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/chaoxing-course-material-downloader)](https://github.com/songoao25/chaoxing-course-material-downloader/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/chaoxing-course-material-downloader)](https://github.com/songoao25/chaoxing-course-material-downloader/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/chaoxing-course-material-downloader)](https://github.com/songoao25/chaoxing-course-material-downloader/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/chaoxing-course-material-downloader)](https://github.com/songoao25/chaoxing-course-material-downloader/issues)
+
+**English** | [简体中文](README.zh-CN.md)
 
 **English** | [中文](README.zh-CN.md)
 
 [![CI](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/test.yml/badge.svg)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/test.yml)
 [![CodeQL](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/codeql.yml/badge.svg)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/codeql.yml)
 [![Release](https://img.shields.io/github/v/release/SONGOAO25/chaoxing-course-material-downloader?include_prereleases)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/releases)
-[![Last commit](https://img.shields.io/github/last-commit/SONGOAO25/chaoxing-course-material-downloader)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/commits/main)
-[![License](https://img.shields.io/github/license/SONGOAO25/chaoxing-course-material-downloader)](LICENSE)
 
 A local-first WebExtension for downloading files from a logged-in Chaoxing course. It scans the **Materials** area and downloadable attachments in **Chapters**, lets the user select a tree of files, and downloads them one by one while preserving the course structure.
 
