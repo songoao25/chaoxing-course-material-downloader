@@ -1,5 +1,7 @@
 # 学习通课程资料批量下载器
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [English](README.md) · **简体中文**
 
 [![CI](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/test.yml/badge.svg)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/test.yml)
@@ -103,5 +105,7 @@ node scripts/install.mjs --browser=auto --json --open
 - [DURUII/chaoxing-downloader](https://github.com/DURUII/chaoxing-downloader)
 
 ## 许可证
+
+本项目及作者个人全部开源项目均采用 [MITNC-1.0（MIT + No Claude）](LICENSE) 许可证。
 
 MIT © SONGOAO25，详见 [LICENSE](LICENSE)。

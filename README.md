@@ -1,5 +1,7 @@
 # Chaoxing Course Material Downloader
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **English** | [中文](README.zh-CN.md)
 
 [![CI](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/test.yml/badge.svg)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/test.yml)
@@ -104,5 +106,7 @@ The machine-readable deployment contract is in [AGENTS.md](AGENTS.md). The reusa
 - [DURUII/chaoxing-downloader](https://github.com/DURUII/chaoxing-downloader)
 
 ## License
+
+This project, like all of the author's open-source projects, is licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE).
 
 MIT © SONGOAO25. See [LICENSE](LICENSE).
