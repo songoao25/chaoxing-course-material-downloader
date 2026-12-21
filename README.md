@@ -8,8 +8,6 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-**English** | [中文](README.zh-CN.md)
-
 [![CI](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/test.yml/badge.svg)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/test.yml)
 [![CodeQL](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/codeql.yml/badge.svg)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/actions/workflows/codeql.yml)
 [![Release](https://img.shields.io/github/v/release/SONGOAO25/chaoxing-course-material-downloader?include_prereleases)](https://github.com/SONGOAO25/chaoxing-course-material-downloader/releases)
