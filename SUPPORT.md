@@ -1,6 +1,6 @@
 # 支持
 
-本仓库是公开的浏览器脚本/扩展项目（[License: MIT](LICENSE)），单人维护；没有付费支持，
+本仓库是公开的浏览器脚本/扩展项目（[License: MITNC-1.0](LICENSE)），单人维护；没有付费支持，
 问题走 GitHub Issues。
 
 ## 报告问题前
